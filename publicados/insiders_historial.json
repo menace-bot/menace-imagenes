@@ -12,5 +12,19 @@
   ],
   "fecha": "2026-11-30",
   "turno": "am"
+ },
+ {
+  "registrado": "2026-11-29",
+  "tipo": "csuite",
+  "ticker": "COHR",
+  "entidad": "Pagliuca Stephen G",
+  "monto_valor": 34652890,
+  "fecha_senal": "2026-11-23",
+  "clave_unica": "COHR_Pagliuca_Stephen_G_2026-11-23_34652890.0",
+  "claves": [
+   "COHR_Pagliuca_Stephen_G_2026-11-23_34652890.0"
+  ],
+  "fecha": "2026-11-30",
+  "turno": "pm"
  }
 ]
