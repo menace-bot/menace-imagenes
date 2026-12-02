@@ -40,5 +40,19 @@
   ],
   "fecha": "2026-12-02",
   "turno": "am"
+ },
+ {
+  "registrado": "2026-11-30",
+  "tipo": "csuite",
+  "ticker": "ET",
+  "entidad": "Warren Kelcy L",
+  "monto_valor": 18816000,
+  "fecha_senal": "2026-11-25",
+  "clave_unica": "ET_Warren_Kelcy_L_2026-11-25_18816000.0",
+  "claves": [
+   "ET_Warren_Kelcy_L_2026-11-25_18816000.0"
+  ],
+  "fecha": "2026-12-02",
+  "turno": "pm"
  }
 ]
