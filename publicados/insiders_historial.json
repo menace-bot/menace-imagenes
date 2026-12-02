@@ -26,5 +26,19 @@
   ],
   "fecha": "2026-11-30",
   "turno": "pm"
+ },
+ {
+  "registrado": "2026-11-30",
+  "tipo": "10%",
+  "ticker": "KYMR",
+  "entidad": "Baker Bros. Advisors LP",
+  "monto_valor": 624999973,
+  "fecha_senal": "2026-11-25",
+  "clave_unica": "KYMR_Baker_Bros._Advisors_LP_2026-11-25_624999973.0",
+  "claves": [
+   "KYMR_Baker_Bros._Advisors_LP_2026-11-25_624999973.0"
+  ],
+  "fecha": "2026-12-02",
+  "turno": "am"
  }
 ]
