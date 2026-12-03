@@ -36,5 +36,24 @@
   "clave_unica": "sec25|0000876661-26-000967",
   "fecha": "2026-12-03",
   "turno": "am"
+ },
+ {
+  "registrado": "2026-12-03",
+  "lado": "entra",
+  "ticker": "RACV",
+  "empresa": "Research Alliance Corp V",
+  "categoria": "🚀 IPO · YA COTIZA",
+  "fecha_efectiva": "2026-12-02",
+  "fecha_anuncio": "2026-12-02",
+  "detalle": "NASDAQ Capital · precio $10.00 · oferta $62,000,000",
+  "fuente": "Nasdaq · calendario IPO",
+  "link": "https://www.nasdaq.com/market-activity/ipos",
+  "motivo": "",
+  "motivo_fuente": "",
+  "regla": "",
+  "fecha_origen": "",
+  "clave_unica": "ipo|priced|1409384-119879",
+  "fecha": "2026-12-03",
+  "turno": "pm"
  }
 ]
