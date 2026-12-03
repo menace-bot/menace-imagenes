@@ -17,5 +17,24 @@
   "clave_unica": "sec25|0000876661-26-000969",
   "fecha": "2026-12-01",
   "turno": "am"
+ },
+ {
+  "registrado": "2026-12-01",
+  "lado": "sale",
+  "ticker": "DV",
+  "empresa": "DoubleVerify Holdings, Inc.",
+  "categoria": "💀 DELISTING",
+  "fecha_efectiva": "2026-12-11",
+  "fecha_anuncio": "2026-11-30",
+  "detalle": "Sale: Common Stock · NYSE · quien lo pide: la bolsa (25-NSE)",
+  "fuente": "SEC · Form 25-NSE",
+  "link": "https://www.sec.gov/Archives/edgar/data/1819928/000087666126000967/0000876661-26-000967-index.htm",
+  "motivo": "NOTIFICATION OF THE REMOVAL FROM LISTING AND REGISTRATION OF THE STATED SECURITIES The New York Stock Exchange hereby notifies the SEC of its intention to remove the entire class of the stated securities from listing and registration on the Exchange at the opening of business on December 11, 2026, pursuant to the provisions of Rule 12d2-2 (a). [ X ] 17 CFR 240.12d2-2(a)(3) That on November 30, 2026, the instruments representing the securities comprising the entire class of this security came to evidence, by operation of law or otherwise, other securities in substitution therefore and represent no other right except, if such be the fact, the right to receive an immediate cash payment. The merger between DoubleVerify Holdings, Inc. and Wallace Merger Sub Inc., a direct, wholly owned subsidiary of Neptune BidCo US Inc., which is the parent company of the Nielsen Company (US), LLC, and is an affiliate of funds managed by Elliott Investment Management L.P. and Brookfield Asset Management Ltd. became effective on November 30, 2026. Each share of Common Stock of DoubleVerify Holdings, Inc. was converted into USD 13.60 in cash, without interest, less any applicable fee, and tax. The Exchange also notifies the Securities and Exchange Commission that as a result of the above indicated conditions this security was suspended from trading on November 30, 2026.",
+  "motivo_fuente": "Form 25-NSE · aviso de NYSE (EX-99.25)",
+  "regla": "17 CFR 240.12d2-2(a)(3)",
+  "fecha_origen": "aviso de la bolsa",
+  "clave_unica": "sec25|0000876661-26-000967",
+  "fecha": "2026-12-03",
+  "turno": "am"
  }
 ]
