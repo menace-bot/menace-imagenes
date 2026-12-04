@@ -68,5 +68,19 @@
   ],
   "fecha": "2026-12-04",
   "turno": "am"
+ },
+ {
+  "registrado": "2026-12-04",
+  "tipo": "csuite",
+  "ticker": "LOMA",
+  "entidad": "Mindlin Marcos Marcelo",
+  "monto_valor": 31441167,
+  "fecha_senal": "2026-12-03",
+  "clave_unica": "LOMA_Mindlin_Marcos_Marcelo_2026-12-03_31441167.0",
+  "claves": [
+   "LOMA_Mindlin_Marcos_Marcelo_2026-12-03_31441167.0"
+  ],
+  "fecha": "2026-12-04",
+  "turno": "pm"
  }
 ]
