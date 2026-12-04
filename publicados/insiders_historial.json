@@ -54,5 +54,19 @@
   ],
   "fecha": "2026-12-02",
   "turno": "pm"
+ },
+ {
+  "registrado": "2026-11-30",
+  "tipo": "10%",
+  "ticker": "TEAM",
+  "entidad": "Cannon-Brookes Michael",
+  "monto_valor": 2000185,
+  "fecha_senal": "2026-11-27",
+  "clave_unica": "TEAM_Cannon-Brookes_Michael_2026-11-27_2000185.0",
+  "claves": [
+   "TEAM_Cannon-Brookes_Michael_2026-11-27_2000185.0"
+  ],
+  "fecha": "2026-12-04",
+  "turno": "am"
  }
 ]
