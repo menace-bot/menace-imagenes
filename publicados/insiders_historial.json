@@ -82,5 +82,19 @@
   ],
   "fecha": "2026-12-04",
   "turno": "pm"
+ },
+ {
+  "registrado": "2026-12-04",
+  "tipo": "10%",
+  "ticker": "CTEV",
+  "entidad": "Ares Management LLC",
+  "monto_valor": 4100000,
+  "fecha_senal": "2026-12-02",
+  "clave_unica": "CTEV_Ares_Management_LLC_2026-12-02_4100000.0",
+  "claves": [
+   "CTEV_Ares_Management_LLC_2026-12-02_4100000.0"
+  ],
+  "fecha": "2026-12-07",
+  "turno": "am"
  }
 ]
