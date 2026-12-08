@@ -55,5 +55,24 @@
   "clave_unica": "ipo|priced|1409384-119879",
   "fecha": "2026-12-03",
   "turno": "pm"
+ },
+ {
+  "registrado": "2026-12-01",
+  "lado": "sale",
+  "ticker": "NCL",
+  "empresa": "Northann Corp.",
+  "categoria": "💀 DELISTING",
+  "fecha_efectiva": "2026-12-11",
+  "fecha_anuncio": "2026-11-30",
+  "detalle": "Sale: Common Stock · NYSE American · quien lo pide: la bolsa (25-NSE)",
+  "fuente": "SEC · Form 25-NSE",
+  "link": "https://www.sec.gov/Archives/edgar/data/1923780/000114331326000064/0001143313-26-000064-index.htm",
+  "motivo": "NOTIFICATION OF THE REMOVAL FROM LISTING AND REGISTRATION OF THE STATED SECURITIES NYSE American LLC (\"NYSE American\" or the \"Exchange\") hereby notifies the Securities and Exchange Commission (the \"Commission\") of its intention to remove the Common Stock of Northann Corp. (the \"Company\") from listing and registration on the Exchange at the opening of business on December 11, 2026, pursuant to the provisions of Rule 12d2-2(b) because, in the opinion of the Exchange, the Common Stock are no longer suitable for continued listing and trading on the Exchange. The Exchange has determined that the Company is not suitable for continued listing under Sections 1001, 1002(e), 1003, and 1007 of the NYSE American Company Guide (the \"Guide\"), pursuant to which, the Exchange may, at any time, suspend dealings in, or remove, a security from listing when in its opinion such security is unsuitable for continued trading on the Exchange. In doing so, under Sections 1001, 1002(e), and 1003 of the Guide, the Exchange may consider any event or condition that makes further dealings on the Exchange unwarranted, including if the company and/or any of its management has engaged in operations, activity, or actions that are contrary to the public interest. In addition, under Section 1007 of the Guide, the Exchange may consider whether there are allegations of financial fraud or other illegality in relation to a company's financial reporting and the resignation by a company's independent auditor due to a disagreement. The Exchange's determination was based on, among other things, the Company's disclosure in its Form 8-K filed with the U.S. Securities and Exchange Commission (the \"SEC\") on August 10, 2026 that its independent auditor (the \"Auditor\") sent a letter, dated June 8, 2026, to the Company terminating its engagement and resigning. More specifically, in its Form 8-K, the Company disclosed that the Auditor's letter stated that the Company's December 31, 2025 Form 10-K was filed \"without its knowledge, authorization or consent\" and that the Auditor did not \"issue, sign, authorize or consent to the inclusion of the audit report dated April 25, 2026 in the Form 10-K.\" In addition, the Auditor's letter stated that it \"expressly disclaim[ed] and reject[ed] any purported audit report, consent, authorization, or representation attributed to it in the 10-K or any other filing, registration statement, offering document or submission to the SEC or any other regulatory authority.\" The Exchange's determination was also based on the Company's failures to make timely, adequate, and accurate disclosures of material information to its shareholders and the investing public. On August 21, 2026, the Exchange determined that the Company's Common Stock should be suspended from trading and directed the preparation and filing with the Commission of this application for the removal of the Common Stock from listing and registration on the NYSE American. The Company was notified on August 21, 2026. The Company had a right to appeal to a Committee of the Board of Directors of the Exchange the determination to delist the Common Stock, provided it filed a written request for such a review with the Secretary of the Exchange within seven calendar days of receiving notice of the delisting determination. The Company filed such a request on August 28, 2026. On November 12, 2026, the Committee issued a decision in which it affirmed the Exchange's determination to delist the Company's Common Stock. The Company was granted an additional 15 calendar days to request the full Committee for Review to reconsider the decision of the Panel. The Company failed to do so by November 27, 2026. Consequently, all conditions precedent under SEC Rule 12d2-2(b) to the filing of this application have been satisfied.",
+  "motivo_fuente": "Form 25-NSE · aviso de NYSE American (EX-99.25)",
+  "regla": "17 CFR 240.12d2-2(b)",
+  "fecha_origen": "aviso de la bolsa",
+  "clave_unica": "sec25|0001143313-26-000064",
+  "fecha": "2026-12-08",
+  "turno": "am"
  }
 ]
