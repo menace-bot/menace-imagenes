@@ -110,5 +110,20 @@
   ],
   "fecha": "2026-12-07",
   "turno": "pm"
+ },
+ {
+  "registrado": "2026-12-09",
+  "tipo": "10%",
+  "ticker": "CBIO",
+  "entidad": "Fairmount Funds Management LLC",
+  "monto_valor": 9999990,
+  "fecha_senal": "2026-12-04",
+  "clave_unica": "CBIO_Fairmount_Funds_Management_LLC_2026-12-04_9999990.0",
+  "empresa": "Crescent Biopharma Inc",
+  "claves": [
+   "CBIO_Fairmount_Funds_Management_LLC_2026-12-04_9999990.0"
+  ],
+  "fecha": "2026-12-09",
+  "turno": "am"
  }
 ]
