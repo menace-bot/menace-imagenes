@@ -125,5 +125,20 @@
   ],
   "fecha": "2026-12-09",
   "turno": "am"
+ },
+ {
+  "registrado": "2026-12-09",
+  "tipo": "csuite",
+  "ticker": "BHVN",
+  "entidad": "Yetimoglu John",
+  "monto_valor": 10967625,
+  "fecha_senal": "2026-12-08",
+  "clave_unica": "BHVN_Yetimoglu_John_2026-12-08_10967625.0",
+  "empresa": "Biohaven Ltd",
+  "claves": [
+   "BHVN_Yetimoglu_John_2026-12-08_10967625.0"
+  ],
+  "fecha": "2026-12-09",
+  "turno": "pm"
  }
 ]
