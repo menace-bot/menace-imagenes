@@ -140,5 +140,20 @@
   ],
   "fecha": "2026-12-09",
   "turno": "pm"
+ },
+ {
+  "registrado": "2026-12-09",
+  "tipo": "csuite",
+  "ticker": "RIG",
+  "entidad": "Mohn Frederik Wilhelm",
+  "monto_valor": 4890000,
+  "fecha_senal": "2026-12-04",
+  "clave_unica": "RIG_Mohn_Frederik_Wilhelm_2026-12-04_4890000.0",
+  "empresa": "Transocean Ltd",
+  "claves": [
+   "RIG_Mohn_Frederik_Wilhelm_2026-12-04_4890000.0"
+  ],
+  "fecha": "2026-12-10",
+  "turno": "pm"
  }
 ]
