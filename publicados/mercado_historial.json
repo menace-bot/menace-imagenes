@@ -74,5 +74,24 @@
   "clave_unica": "sec25|0001143313-26-000064",
   "fecha": "2026-12-08",
   "turno": "am"
+ },
+ {
+  "registrado": "2026-12-03",
+  "lado": "sale",
+  "ticker": "BN",
+  "empresa": "BROOKFIELD Corp /ON/",
+  "categoria": "💀 DELISTING",
+  "fecha_efectiva": "2026-12-14",
+  "fecha_anuncio": "2026-12-03",
+  "detalle": "Sale: Class A Limited Voting Shares · NYSE · quien lo pide: la bolsa (25-NSE)",
+  "fuente": "SEC · Form 25-NSE",
+  "link": "https://www.sec.gov/Archives/edgar/data/1001085/000087666126000986/0000876661-26-000986-index.htm",
+  "motivo": "NOTIFICATION OF THE REMOVAL FROM LISTING AND REGISTRATION OF THE STATED SECURITIES The New York Stock Exchange hereby notifies the SEC of its intention to remove the entire class of the stated securities from listing and registration on the Exchange at the opening of business on December 14, 2026, pursuant to the provisions of Rule 12d2-2 (a). [ X ] 17 CFR 240.12d2-2(a)(3) That on December 01, 2026 the instruments representing the securities comprising the entire class of this security came to evidence, by operation of law or otherwise, other securities in substitution therefore and represent no other right except, if such be the fact, the right to receive an immediate cash payment. Pursuant to the Simplification of the Corporate Structure (via Plan of Arrangement), Brookfield Corporation (\"Old BN\") and Brookfield Wealth Solutions Ltd. (\"Old BNT\") will be converted into a single publicly traded corporation, Brookfield Corporation Ltd. (\"New BN\"). For each Brookfield Corporation (\"Old BN\") and each Brookfield Wealth Solutions Ltd. (\"Old BNT\"), holders will be entitled to receive one (1) share of Brookfield Corporation Ltd. Class A Limited Voting Shares (\"New BN\"). The Exchange also notifies the Securities and Exchange Commission that as a result of the above indicated conditions this security was suspended from trading on December 03, 2026.",
+  "motivo_fuente": "Form 25-NSE · aviso de NYSE (EX-99.25)",
+  "regla": "17 CFR 240.12d2-2(a)(3)",
+  "fecha_origen": "aviso de la bolsa",
+  "clave_unica": "sec25|0000876661-26-000986",
+  "fecha": "2026-12-10",
+  "turno": "am"
  }
 ]
