@@ -155,5 +155,20 @@
   ],
   "fecha": "2026-12-10",
   "turno": "pm"
+ },
+ {
+  "registrado": "2026-12-10",
+  "tipo": "10%",
+  "ticker": "UWMC",
+  "entidad": "Oco Capital Gp LLC",
+  "monto_valor": 6139800,
+  "fecha_senal": "2026-12-08",
+  "clave_unica": "UWMC_Oco_Capital_Gp_LLC_2026-12-08_6139800.0",
+  "empresa": "UWM Holdings Corp",
+  "claves": [
+   "UWMC_Oco_Capital_Gp_LLC_2026-12-08_6139800.0"
+  ],
+  "fecha": "2026-12-11",
+  "turno": "am"
  }
 ]
