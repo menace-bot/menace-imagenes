@@ -170,5 +170,20 @@
   ],
   "fecha": "2026-12-11",
   "turno": "am"
+ },
+ {
+  "registrado": "2026-12-11",
+  "tipo": "csuite",
+  "ticker": "UTI",
+  "entidad": "Coliseum Capital Management, LLC",
+  "monto_valor": 32518082,
+  "fecha_senal": "2026-12-08",
+  "clave_unica": "UTI_Coliseum_Capital_Management,_LLC_2026-12-08_32518082.0",
+  "empresa": "Universal Technical Institute Inc",
+  "claves": [
+   "UTI_Coliseum_Capital_Management,_LLC_2026-12-08_32518082.0"
+  ],
+  "fecha": "2026-12-11",
+  "turno": "pm"
  }
 ]
