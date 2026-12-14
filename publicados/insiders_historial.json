@@ -185,5 +185,20 @@
   ],
   "fecha": "2026-12-11",
   "turno": "pm"
+ },
+ {
+  "registrado": "2026-12-11",
+  "tipo": "10%",
+  "ticker": "SUPA",
+  "entidad": "Metaplanet Holdings, Inc.",
+  "monto_valor": 2500000,
+  "fecha_senal": "2026-12-10",
+  "clave_unica": "SUPA_Metaplanet_Holdings,_Inc._2026-12-10_2500000.0",
+  "empresa": "Superplanet Inc",
+  "claves": [
+   "SUPA_Metaplanet_Holdings,_Inc._2026-12-10_2500000.0"
+  ],
+  "fecha": "2026-12-14",
+  "turno": "am"
  }
 ]
