@@ -200,5 +200,20 @@
   ],
   "fecha": "2026-12-14",
   "turno": "am"
+ },
+ {
+  "registrado": "2026-12-11",
+  "tipo": "csuite",
+  "ticker": "SKYD",
+  "entidad": "Cardinale Gerald J.",
+  "monto_valor": 11000056,
+  "fecha_senal": "2026-12-09",
+  "clave_unica": "SKYD_Cardinale_Gerald_J._2026-12-09_11000056.0",
+  "empresa": "Skydance Corp",
+  "claves": [
+   "SKYD_Cardinale_Gerald_J._2026-12-09_11000056.0"
+  ],
+  "fecha": "2026-12-14",
+  "turno": "pm"
  }
 ]
