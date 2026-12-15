@@ -93,5 +93,24 @@
   "clave_unica": "sec25|0000876661-26-000986",
   "fecha": "2026-12-10",
   "turno": "am"
+ },
+ {
+  "registrado": "2026-12-11",
+  "lado": "sale",
+  "ticker": "OGN",
+  "empresa": "Organon & Co.",
+  "categoria": "💀 DELISTING",
+  "fecha_efectiva": "2026-12-22",
+  "fecha_anuncio": "2026-12-11",
+  "detalle": "Sale: Common Stock · NYSE · quien lo pide: la bolsa (25-NSE)",
+  "fuente": "SEC · Form 25-NSE",
+  "link": "https://www.sec.gov/Archives/edgar/data/1821825/000087666126001001/0000876661-26-001001-index.htm",
+  "motivo": "NOTIFICATION OF THE REMOVAL FROM LISTING AND REGISTRATION OF THE STATED SECURITIES The New York Stock Exchange hereby notifies the SEC of its intention to remove the entire class of the stated securities from listing and registration on the Exchange at the opening of business on December 22, 2026, pursuant to the provisions of Rule 12d2-2 (a). [ X ] 17 CFR 240.12d2-2(a)(3) That on December 11, 2026 the instruments representing the securities comprising the entire class of this security came to evidence, by operation of law or otherwise, other securities in substitution therefore and represent no other right except, if such be the fact, the right to receive an immediate cash payment. The merger between Organon & Co. and Sun Pharma America, Inc., a wholly owned subsidiary of Sun Pharmaceutical Holdings USA, Inc. became effective on December 11, 2026. Each share of Common Stock of Organon & Co. was converted into USD 14.00 in cash, without interest, less any applicable fee, and tax. The Exchange also notifies the Securities and Exchange Commission that as a result of the above indicated conditions this security was suspended from trading on December 11, 2026.",
+  "motivo_fuente": "Form 25-NSE · aviso de NYSE (EX-99.25)",
+  "regla": "17 CFR 240.12d2-2(a)(3)",
+  "fecha_origen": "aviso de la bolsa",
+  "clave_unica": "sec25|0000876661-26-001001",
+  "fecha": "2026-12-15",
+  "turno": "am"
  }
 ]
