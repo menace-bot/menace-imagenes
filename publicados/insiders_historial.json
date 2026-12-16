@@ -215,5 +215,20 @@
   ],
   "fecha": "2026-12-14",
   "turno": "pm"
+ },
+ {
+  "registrado": "2026-12-14",
+  "tipo": "10%",
+  "ticker": "LENZ",
+  "entidad": "Leonard Braden Michael",
+  "monto_valor": 2517172,
+  "fecha_senal": "2026-12-11",
+  "clave_unica": "LENZ_Leonard_Braden_Michael_2026-12-11_2517172.0",
+  "empresa": "LENZ Therapeutics Inc",
+  "claves": [
+   "LENZ_Leonard_Braden_Michael_2026-12-11_2517172.0"
+  ],
+  "fecha": "2026-12-16",
+  "turno": "am"
  }
 ]
