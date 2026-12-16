@@ -230,5 +230,20 @@
   ],
   "fecha": "2026-12-16",
   "turno": "am"
+ },
+ {
+  "registrado": "2026-12-16",
+  "tipo": "csuite",
+  "ticker": "BRSL",
+  "entidad": "Drago Enrico",
+  "monto_valor": 3943800,
+  "fecha_senal": "2026-12-15",
+  "clave_unica": "BRSL_Drago_Enrico_2026-12-15_3943800.0",
+  "empresa": "Brightstar Lottery PLC",
+  "claves": [
+   "BRSL_Drago_Enrico_2026-12-15_3943800.0"
+  ],
+  "fecha": "2026-12-16",
+  "turno": "pm"
  }
 ]
