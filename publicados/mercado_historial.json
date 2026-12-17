@@ -131,5 +131,24 @@
   "clave_unica": "ipo|upcoming|1409007-119836",
   "fecha": "2026-12-15",
   "turno": "pm"
+ },
+ {
+  "registrado": "2026-12-17",
+  "lado": "entra",
+  "ticker": "LIS",
+  "empresa": "LIS Technologies Inc",
+  "categoria": "🚀 IPO · YA COTIZA",
+  "fecha_efectiva": "2026-12-16",
+  "fecha_anuncio": "2026-12-16",
+  "detalle": "NASDAQ Capital · precio $6.00 · oferta $18,600,000",
+  "fuente": "Nasdaq · calendario IPO",
+  "link": "https://www.nasdaq.com/market-activity/ipos",
+  "motivo": "",
+  "motivo_fuente": "",
+  "regla": "",
+  "fecha_origen": "",
+  "clave_unica": "ipo|priced|1268763-119729",
+  "fecha": "2026-12-17",
+  "turno": "pm"
  }
 ]
