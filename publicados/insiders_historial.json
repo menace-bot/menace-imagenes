@@ -245,5 +245,20 @@
   ],
   "fecha": "2026-12-16",
   "turno": "pm"
+ },
+ {
+  "registrado": "2026-12-16",
+  "tipo": "10%",
+  "ticker": "FLG",
+  "entidad": "Liberty 77 Capital L.P.",
+  "monto_valor": 50081935,
+  "fecha_senal": "2026-12-11",
+  "clave_unica": "FLG_Liberty_77_Capital_L.P._2026-12-11_50081935.0",
+  "empresa": "Flagstar Bank NA",
+  "claves": [
+   "FLG_Liberty_77_Capital_L.P._2026-12-11_50081935.0"
+  ],
+  "fecha": "2026-12-18",
+  "turno": "am"
  }
 ]
