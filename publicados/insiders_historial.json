@@ -260,5 +260,20 @@
   ],
   "fecha": "2026-12-18",
   "turno": "am"
+ },
+ {
+  "registrado": "2026-12-15",
+  "tipo": "csuite",
+  "ticker": "SYM",
+  "entidad": "Pagliuca Stephen G",
+  "monto_valor": 3196452,
+  "fecha_senal": "2026-12-11",
+  "clave_unica": "SYM_Pagliuca_Stephen_G_2026-12-11_3196452.0",
+  "empresa": "Symbotic Inc",
+  "claves": [
+   "SYM_Pagliuca_Stephen_G_2026-12-11_3196452.0"
+  ],
+  "fecha": "2026-12-18",
+  "turno": "pm"
  }
 ]
